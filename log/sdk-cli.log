@@ -1,0 +1,1841 @@
+2025-07-23T09:50:59.691Z CLI info [main]     Server listening on port: 5400
+2025-07-23T09:51:00.152Z CLI info     Config : {"userName":"pmniteshkumar_p1ayKZ","accessKey":"NpPSDqqJ9NyqySxykhHJ","framework":"testng","platforms":[{"os":"Windows","osVersion":10,"browserName":"Chrome","browserVersion":120},{"os":"OS X","osVersion":"Monterey","browserName":"Safari","browserVersion":15.6},{"deviceName":"iPhone 13","osVersion":15,"browserName":"Chromium","deviceOrientation":"portrait"}],"parallelsPerPlatform":1,"browserstackLocal":true,"buildName":"bstack-demo","projectName":"BrowserStack Sample","CUSTOM_TAG_1":"You can set a custom Build Tag here","networkLogs":true,"consoleLogs":"info","percy":false,"percyCaptureMode":"auto"}
+2025-07-23T09:51:00.164Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]   [7d11c817-6413-4cd3-9547-9b4adc63d95a]  Starting testhub from 4116:0
+2025-07-23T09:51:00.165Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]   [7d11c817-6413-4cd3-9547-9b4adc63d95a]  startBuild: payload=
+
+{"started_at":"2025-07-23T09:51:00.164Z","host_info":{"hostname":"Nitesh","platform":"win32","type":"Windows_NT","version":"Windows 10 Home Single Language","arch":"x64"},"ci_info":{"build_number":null},"version_control":{},"project_name":"BrowserStack Sample","name":"bstack-demo","build_identifier":"#${BUILD_NUMBER}","build_run_identifier":null,"description":"","tags":["You can set a custom Build Tag here"],"failed_tests_rerun":false,"accessibility":{"settings":{}},"framework_details":{"frameworkName":"TestNG","frameworkVersion":"7.9.0","sdkVersion":"1.38.0","cliVersion":"1.6.0","language":"java","testFramework":{"name":"selenium","version":"4.20.0"}},"product_map":{"observability":true,"accessibility":null,"percy":false,"automate":true,"app_automate":false},"browserstackAutomation":true}
+2025-07-23T09:51:00.165Z CLI info  [pmniteshkumar_p1ayKZ]   [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-07-23T09:51:01.644Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]   [7d11c817-6413-4cd3-9547-9b4adc63d95a]  startBuild: response=5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz
+2025-07-23T09:51:01.647Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-07-23T09:51:10.135Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-07-23T09:51:10.467Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-07-23T09:51:10.467Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-07-23T09:51:10.467Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-07-23T09:51:15.578Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-07-23T09:51:16.582Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  stopBuild: 5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz request={"finished_at":"2025-07-23T09:51:15.578Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2025-07-23T09:51:16.585Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-07-23T09:51:16.586Z CLI info [observability:module]  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  Visit https://observability.browserstack.com/builds/5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz to view build report, insights, and many more debugging information all at one place!
+2025-07-23T09:51:19.377Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-07-23T09:51:20.253Z CLI info  [pmniteshkumar_p1ayKZ]  [5acvahsdepujfyxtwreh0ce9om20ujbhnuvj74zz]  [7d11c817-6413-4cd3-9547-9b4adc63d95a]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-07-23T09:57:32.627Z CLI info [main]     Server listening on port: 5400
+2025-07-23T09:57:33.029Z CLI info     Config : {"userName":"pmniteshkumar_p1ayKZ","accessKey":"NpPSDqqJ9NyqySxykhHJ","framework":"testng","platforms":[{"os":"Windows","osVersion":10,"browserName":"Chrome","browserVersion":120},{"os":"OS X","osVersion":"Monterey","browserName":"Safari","browserVersion":15.6},{"deviceName":"iPhone 13","osVersion":15,"browserName":"Chromium","deviceOrientation":"portrait"}],"parallelsPerPlatform":1,"browserstackLocal":true,"buildName":"bstack-demo","projectName":"BrowserStack Sample","CUSTOM_TAG_1":"You can set a custom Build Tag here","networkLogs":true,"consoleLogs":"info","percy":false,"percyCaptureMode":"auto"}
+2025-07-23T09:57:33.037Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]   [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Starting testhub from 2044:0
+2025-07-23T09:57:33.038Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]   [dae5652e-8c8a-4ffc-97eb-4872426ef348]  startBuild: payload=
+
+{"started_at":"2025-07-23T09:57:33.038Z","host_info":{"hostname":"Nitesh","platform":"win32","type":"Windows_NT","version":"Windows 10 Home Single Language","arch":"x64"},"ci_info":{"build_number":null},"version_control":{},"project_name":"BrowserStack Sample","name":"bstack-demo","build_identifier":"#${BUILD_NUMBER}","build_run_identifier":null,"description":"","tags":["You can set a custom Build Tag here"],"failed_tests_rerun":false,"accessibility":{"settings":{}},"framework_details":{"frameworkName":"TestNG","frameworkVersion":"7.9.0","sdkVersion":"1.38.0","cliVersion":"1.6.0","language":"java","testFramework":{"name":"selenium","version":"4.20.0"}},"product_map":{"observability":true,"accessibility":null,"percy":false,"automate":true,"app_automate":false},"browserstackAutomation":true}
+2025-07-23T09:57:33.038Z CLI info  [pmniteshkumar_p1ayKZ]   [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-07-23T09:57:34.358Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]   [dae5652e-8c8a-4ffc-97eb-4872426ef348]  startBuild: response=qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l
+2025-07-23T09:57:34.361Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-07-23T09:57:39.730Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-07-23T09:57:40.041Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-07-23T09:57:40.042Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-07-23T09:57:40.043Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-07-23T09:57:44.438Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:57:44.417Z',
+      uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+      kind: 'TEST_LOG',
+      message: '"[Default test-2@2] INFO org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms."',
+      level: 'INFO',
+      test_run_uuid: '0a485390-9a9c-432e-a890-996a44f6d896'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:57:44.448Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:57:44.442Z',
+      uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+      kind: 'TEST_LOG',
+      message: '"[Default test-1@1] INFO org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms."',
+      level: 'INFO',
+      test_run_uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:57:44.455Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:57:44.451Z',
+      uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+      kind: 'TEST_LOG',
+      message: '"[Default test-0@0] INFO org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms."',
+      level: 'INFO',
+      test_run_uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:57:44.544Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'c614312f-f878-4ac9-9c63-7c0cf0cc0e1f',
+    name: 'setUp',
+    result: 'pending',
+    test_run_id: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:57:44.529Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:44.546Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'f6964f04-e5d0-47b4-977e-20bf67d6f190',
+    name: 'setUp',
+    result: 'pending',
+    test_run_id: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:57:44.529Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:44.546Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '64c36b78-9627-4376-9ecb-194a0a636c8f',
+    name: 'setUp',
+    result: 'pending',
+    test_run_id: '0a485390-9a9c-432e-a890-996a44f6d896',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:57:44.529Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:46.400Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'c614312f-f878-4ac9-9c63-7c0cf0cc0e1f',
+      name: 'setUp',
+      result: 'pending',
+      test_run_id: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:57:44.529Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'f6964f04-e5d0-47b4-977e-20bf67d6f190',
+      name: 'setUp',
+      result: 'pending',
+      test_run_id: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:57:44.529Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '64c36b78-9627-4376-9ecb-194a0a636c8f',
+      name: 'setUp',
+      result: 'pending',
+      test_run_id: '0a485390-9a9c-432e-a890-996a44f6d896',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:57:44.529Z'
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:57:46.402Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:57:52.117Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'c614312f-f878-4ac9-9c63-7c0cf0cc0e1f',
+    name: 'setUp',
+    result: 'passed',
+    test_run_id: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:57:44.529Z',
+    finished_at: '2025-07-23T09:57:52.113Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:52.147Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+    name: 'scrapeAndTranslateArticles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception'
+    },
+    identifier: 'scrapeAndTranslateArticles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-07-23T09:57:52.141Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:52.411Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'c614312f-f878-4ac9-9c63-7c0cf0cc0e1f',
+      name: 'setUp',
+      result: 'passed',
+      test_run_id: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:57:44.529Z',
+      finished_at: '2025-07-23T09:57:52.113Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+      name: 'scrapeAndTranslateArticles',
+      body: [Object],
+      identifier: 'scrapeAndTranslateArticles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-07-23T09:57:52.141Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:57:52.413Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:57:53.129Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'f6964f04-e5d0-47b4-977e-20bf67d6f190',
+    name: 'setUp',
+    result: 'passed',
+    test_run_id: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:57:44.529Z',
+    finished_at: '2025-07-23T09:57:53.124Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:53.148Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+    name: 'scrapeAndTranslateArticles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception'
+    },
+    identifier: 'scrapeAndTranslateArticles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-07-23T09:57:53.143Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:57:54.419Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'f6964f04-e5d0-47b4-977e-20bf67d6f190',
+      name: 'setUp',
+      result: 'passed',
+      test_run_id: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:57:44.529Z',
+      finished_at: '2025-07-23T09:57:53.124Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+      name: 'scrapeAndTranslateArticles',
+      body: [Object],
+      identifier: 'scrapeAndTranslateArticles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-07-23T09:57:53.143Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:57:54.419Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:12.470Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '64c36b78-9627-4376-9ecb-194a0a636c8f',
+    name: 'setUp',
+    result: 'passed',
+    test_run_id: '0a485390-9a9c-432e-a890-996a44f6d896',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:57:44.529Z',
+    finished_at: '2025-07-23T09:58:12.462Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:12.502Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+    name: 'scrapeAndTranslateArticles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception'
+    },
+    identifier: 'scrapeAndTranslateArticles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-07-23T09:58:12.494Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:12.503Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '64c36b78-9627-4376-9ecb-194a0a636c8f',
+      name: 'setUp',
+      result: 'passed',
+      test_run_id: '0a485390-9a9c-432e-a890-996a44f6d896',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:57:44.529Z',
+      finished_at: '2025-07-23T09:58:12.462Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+      name: 'scrapeAndTranslateArticles',
+      body: [Object],
+      identifier: 'scrapeAndTranslateArticles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-07-23T09:58:12.494Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:58:12.504Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:14.813Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+    integrations: { browserstack: [Object] }
+  }
+} to 2044:0
+2025-07-23T09:58:14.820Z CLI warn [observability:java:testng]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  TestRunFinished: event={"test_hook_last_started":"BEFORE_CLASS","test_failure_type":"UnhandledError","test_rerun_name":"Default test-1","test_result_at":"2025-07-23T15:28:12.009073600","test_scope":"Default suite.com.browserstack.ElPaisScraperTest","test_framework_name":"TestNG","test_tags":"","cbt_session_created":true,"test_started_at":"2025-07-23T15:27:52.141464100","platform_index":0,"test_failure":[{"backtrace":["org.openqa.selenium.WebDriverException: Build info: version: '4.20.0', revision: '866c76ca80'","System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'","Driver info: org.openqa.selenium.remote.RemoteWebDriver","Command: [3baa4e93bd62c62900dae331333b6f88f45e4ad6, clickElement {id=node-2FD41813-C2A3-46CB-9DC3-430C43E8E6D3}]","Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 15.6.1, optimalHubUrl: hub-aps.browserstack.com, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:platformBuildVersion: 21G83, safari:platformVersion: 12.5.1, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webdriver.remote.sessionid: 3baa4e93bd62c62900dae331333..., webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}}","Element: [[RemoteWebDriver: Safari on mac (3baa4e93bd62c62900dae331333b6f88f45e4ad6)] -> xpath: //a[contains(@href, '/opinion/')]]","Session ID: 3baa4e93bd62c62900dae331333b6f88f45e4ad6\r","\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r","\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r","\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r","\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r","\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r","\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r","\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\r","\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\r","\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\r","\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\r","\tat com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles(ElPaisScraperTest.java:56)\r","\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:819)\r","\tat org.testng.TestRunner.run(TestRunner.java:619)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:443)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\r","\tat java.base/java.lang.Thread.run(Thread.java:1583)\r"]}],"test_framework_version":"7.9.0","test_logs":[],"test_scopes":["Default suite","com.browserstack.ElPaisScraperTest"],"test_code":"public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception","test_id":"Default test-1@1","test_uuid":"c316b521-1a1f-46a9-9b61-981e46004cfe","test_ended_at":"2025-07-23T15:28:12.011198100","automate_session_name":"Default test-11","test_hook_last_finished":"BEFORE_CLASS","test_session_name":"com.browserstack.ElPaisScraperTest-scrapeAndTranslateArticles","test_hook_state":"sdk:hook:f73966e6","custom_metadata":{},"test_failure_reason":"org.openqa.selenium.WebDriverException: Build info: version: '4.20.0', revision: '866c76ca80'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\nDriver info: org.openqa.selenium.remote.RemoteWebDriver\nCommand: [3baa4e93bd62c62900dae331333b6f88f45e4ad6, clickElement {id=node-2FD41813-C2A3-46CB-9DC3-430C43E8E6D3}]\nCapabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 15.6.1, optimalHubUrl: hub-aps.browserstack.com, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:platformBuildVersion: 21G83, safari:platformVersion: 12.5.1, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webdriver.remote.sessionid: 3baa4e93bd62c62900dae331333..., webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}}\nElement: [[RemoteWebDriver: Safari on mac (3baa4e93bd62c62900dae331333b6f88f45e4ad6)] -> xpath: //a[contains(@href, '/opinion/')]]\nSession ID: 3baa4e93bd62c62900dae331333b6f88f45e4ad6","test_location":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_hooks_started":{"BEFORE_CLASS":[]},"test_file_path":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_result":"failed","test_hooks_finished":{"BEFORE_CLASS":[{"hook_name":"setUp","hook_result":"passed","test_file_path":"testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","event_started_at":"2025-07-23T15:27:44.529205300","hook_id":"c614312f-f878-4ac9-9c63-7c0cf0cc0e1f","hook_logs":[],"logs":[],"key":"BEFORE_CLASS","custom_metadata":{},"event_ended_at":"2025-07-23T15:27:52.113063800","test_location":"testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java"}]},"hook_id":"c614312f-f878-4ac9-9c63-7c0cf0cc0e1f","test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"scrapeAndTranslateArticles","logs":[]}
+2025-07-23T09:58:14.821Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+    name: 'scrapeAndTranslateArticles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception'
+    },
+    identifier: 'scrapeAndTranslateArticles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 19870,
+    started_at: '2025-07-23T09:57:52.141Z',
+    finished_at: '2025-07-23T09:58:12.011Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: "org.openqa.selenium.WebDriverException: Build info: version: '4.20.0', revision: '866c76ca80'\n" +
+      "System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\n" +
+      'Driver info: org.openqa.selenium.remote.RemoteWebDriver\n' +
+      'Command: [3baa4e93bd62c62900dae331333b6f88f45e4ad6, clickElement {id=node-2FD41813-C2A3-46CB-9DC3-430C43E8E6D3}]\n' +
+      'Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 15.6.1, optimalHubUrl: hub-aps.browserstack.com, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:platformBuildVersion: 21G83, safari:platformVersion: 12.5.1, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webdriver.remote.sessionid: 3baa4e93bd62c62900dae331333..., webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}}\n' +
+      "Element: [[RemoteWebDriver: Safari on mac (3baa4e93bd62c62900dae331333b6f88f45e4ad6)] -> xpath: //a[contains(@href, '/opinion/')]]\n" +
+      'Session ID: 3baa4e93bd62c62900dae331333b6f88f45e4ad6',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-1' },
+    hooks: [ 'c614312f-f878-4ac9-9c63-7c0cf0cc0e1f' ],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:14.845Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+    name: 'analyzeTitles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.analyzeTitles()'
+    },
+    identifier: 'analyzeTitles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-07-23T09:58:14.840Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:14.932Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:14.930Z',
+      uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+      kind: 'TEST_LOG',
+      message: '"Repeated words (more than twice):"',
+      level: 'INFO',
+      test_run_uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:16.513Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'c316b521-1a1f-46a9-9b61-981e46004cfe',
+      name: 'scrapeAndTranslateArticles',
+      body: [Object],
+      identifier: 'scrapeAndTranslateArticles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'failed',
+      duration_in_ms: 19870,
+      started_at: '2025-07-23T09:57:52.141Z',
+      finished_at: '2025-07-23T09:58:12.011Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: "org.openqa.selenium.WebDriverException: Build info: version: '4.20.0', revision: '866c76ca80'\n" +
+        "System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\n" +
+        'Driver info: org.openqa.selenium.remote.RemoteWebDriver\n' +
+        'Command: [3baa4e93bd62c62900dae331333b6f88f45e4ad6, clickElement {id=node-2FD41813-C2A3-46CB-9DC3-430C43E8E6D3}]\n' +
+        'Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 15.6.1, optimalHubUrl: hub-aps.browserstack.com, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:platformBuildVersion: 21G83, safari:platformVersion: 12.5.1, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webdriver.remote.sessionid: 3baa4e93bd62c62900dae331333..., webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}}\n' +
+        "Element: [[RemoteWebDriver: Safari on mac (3baa4e93bd62c62900dae331333b6f88f45e4ad6)] -> xpath: //a[contains(@href, '/opinion/')]]\n" +
+        'Session ID: 3baa4e93bd62c62900dae331333b6f88f45e4ad6',
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [Array],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+      name: 'analyzeTitles',
+      body: [Object],
+      identifier: 'analyzeTitles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-07-23T09:58:14.840Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  { event_type: 'LogCreated', logs: [ [Object] ] }
+] to 2044:0
+2025-07-23T09:58:16.514Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:16.635Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+    integrations: { browserstack: [Object] }
+  }
+} to 2044:0
+2025-07-23T09:58:16.644Z CLI warn [observability:java:testng]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  TestRunFinished: event={"test_hook_last_started":"BEFORE_CLASS","test_failure_type":"UnhandledError","test_rerun_name":"Default test-0","test_result_at":"2025-07-23T15:28:13.411659700","test_scope":"Default suite.com.browserstack.ElPaisScraperTest","test_framework_name":"TestNG","test_tags":"","cbt_session_created":true,"test_started_at":"2025-07-23T15:27:53.143559300","platform_index":0,"test_failure":[{"backtrace":["org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href=\"https://elpais.com/opinion/\" class=\"\" data-mrf-link=\"https://elpais.com/opinion/\" cmp-ltrk=\"portada_menu\" cmp-ltrk-idx=\"1\" mrfobservableid=\"fcf725cc-65f1-4d08-afd6-2b34c096fc26\">...</a> is not clickable at point (238, 293). Other element would receive the click: <button id=\"didomi-notice-learn-more-button\" class=\"didomi-components-button didomi-button didomi-learn-more-button didomi-button-standard standard-button\" aria-label=\"Learn More: Configure your consents\" style=\"color: rgb(68, 68, 68); background-color: rgb(238, 238, 238); border-radius: 0px; border-color: rgba(34, 34, 34, 0.2); border-width: 1px; display: block !important;\">...</button>","  (Session info: chrome=120.0.6099.63)","Build info: version: '4.20.0', revision: '866c76ca80'","System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'","Driver info: org.openqa.selenium.remote.RemoteWebDriver","Command: [6d484d5abd740167cf7ba084addc1c971c602c43, clickElement {id=DB2DD1A91CC12F0AA8D8A8427AD21CCC_element_11}]","Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 120.0.6099.63, chrome: {chromedriverVersion: 120.0.6099.62 (93ab19d804d4..., userDataDir: C:\\Windows\\proxy\\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-aps.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 6d484d5abd740167cf7ba084add...}","Element: [[RemoteWebDriver: chrome on windows (6d484d5abd740167cf7ba084addc1c971c602c43)] -> xpath: //a[contains(@href, '/opinion/')]]","Session ID: 6d484d5abd740167cf7ba084addc1c971c602c43\r","\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r","\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r","\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r","\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r","\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r","\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r","\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\r","\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\r","\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\r","\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\r","\tat com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles(ElPaisScraperTest.java:56)\r","\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:819)\r","\tat org.testng.TestRunner.run(TestRunner.java:619)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:443)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\r","\tat java.base/java.lang.Thread.run(Thread.java:1583)\r"]}],"test_framework_version":"7.9.0","test_logs":[],"test_scopes":["Default suite","com.browserstack.ElPaisScraperTest"],"test_code":"public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception","test_id":"Default test-0@0","test_uuid":"8360d594-6beb-4c9e-b61b-3bc66370cd14","test_ended_at":"2025-07-23T15:28:13.413001","automate_session_name":"Default test-00","test_hook_last_finished":"BEFORE_CLASS","test_session_name":"com.browserstack.ElPaisScraperTest-scrapeAndTranslateArticles","test_hook_state":"sdk:hook:8b8b05c0","custom_metadata":{},"test_failure_reason":"org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href=\"https://elpais.com/opinion/\" class=\"\" data-mrf-link=\"https://elpais.com/opinion/\" cmp-ltrk=\"portada_menu\" cmp-ltrk-idx=\"1\" mrfobservableid=\"fcf725cc-65f1-4d08-afd6-2b34c096fc26\">...</a> is not clickable at point (238, 293). Other element would receive the click: <button id=\"didomi-notice-learn-more-button\" class=\"didomi-components-button didomi-button didomi-learn-more-button didomi-button-standard standard-button\" aria-label=\"Learn More: Configure your consents\" style=\"color: rgb(68, 68, 68); background-color: rgb(238, 238, 238); border-radius: 0px; border-color: rgba(34, 34, 34, 0.2); border-width: 1px; display: block !important;\">...</button>\n  (Session info: chrome=120.0.6099.63)\nBuild info: version: '4.20.0', revision: '866c76ca80'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\nDriver info: org.openqa.selenium.remote.RemoteWebDriver\nCommand: [6d484d5abd740167cf7ba084addc1c971c602c43, clickElement {id=DB2DD1A91CC12F0AA8D8A8427AD21CCC_element_11}]\nCapabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 120.0.6099.63, chrome: {chromedriverVersion: 120.0.6099.62 (93ab19d804d4..., userDataDir: C:\\Windows\\proxy\\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-aps.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 6d484d5abd740167cf7ba084add...}\nElement: [[RemoteWebDriver: chrome on windows (6d484d5abd740167cf7ba084addc1c971c602c43)] -> xpath: //a[contains(@href, '/opinion/')]]\nSession ID: 6d484d5abd740167cf7ba084addc1c971c602c43","test_location":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_hooks_started":{"BEFORE_CLASS":[]},"test_file_path":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_result":"failed","test_hooks_finished":{"BEFORE_CLASS":[{"hook_name":"setUp","hook_result":"passed","test_file_path":"testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","event_started_at":"2025-07-23T15:27:44.529205300","hook_id":"f6964f04-e5d0-47b4-977e-20bf67d6f190","hook_logs":[],"logs":[],"key":"BEFORE_CLASS","custom_metadata":{},"event_ended_at":"2025-07-23T15:27:53.124302800","test_location":"testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java"}]},"hook_id":"f6964f04-e5d0-47b4-977e-20bf67d6f190","test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"scrapeAndTranslateArticles","logs":[]}
+2025-07-23T09:58:16.647Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+    name: 'scrapeAndTranslateArticles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception'
+    },
+    identifier: 'scrapeAndTranslateArticles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 20270,
+    started_at: '2025-07-23T09:57:53.143Z',
+    finished_at: '2025-07-23T09:58:13.413Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="https://elpais.com/opinion/" class="" data-mrf-link="https://elpais.com/opinion/" cmp-ltrk="portada_menu" cmp-ltrk-idx="1" mrfobservableid="fcf725cc-65f1-4d08-afd6-2b34c096fc26">...</a> is not clickable at point (238, 293). Other element would receive the click: <button id="didomi-notice-learn-more-button" class="didomi-components-button didomi-button didomi-learn-more-button didomi-button-standard standard-button" aria-label="Learn More: Configure your consents" style="color: rgb(68, 68, 68); background-color: rgb(238, 238, 238); border-radius: 0px; border-color: rgba(34, 34, 34, 0.2); border-width: 1px; display: block !important;">...</button>\n' +
+      '  (Session info: chrome=120.0.6099.63)\n' +
+      "Build info: version: '4.20.0', revision: '866c76ca80'\n" +
+      "System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\n" +
+      'Driver info: org.openqa.selenium.remote.RemoteWebDriver\n' +
+      'Command: [6d484d5abd740167cf7ba084addc1c971c602c43, clickElement {id=DB2DD1A91CC12F0AA8D8A8427AD21CCC_element_11}]\n' +
+      'Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 120.0.6099.63, chrome: {chromedriverVersion: 120.0.6099.62 (93ab19d804d4..., userDataDir: C:\\Windows\\proxy\\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-aps.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 6d484d5abd740167cf7ba084add...}\n' +
+      "Element: [[RemoteWebDriver: chrome on windows (6d484d5abd740167cf7ba084addc1c971c602c43)] -> xpath: //a[contains(@href, '/opinion/')]]\n" +
+      'Session ID: 6d484d5abd740167cf7ba084addc1c971c602c43',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-0' },
+    hooks: [ 'f6964f04-e5d0-47b4-977e-20bf67d6f190' ],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:16.671Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+    name: 'analyzeTitles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.analyzeTitles()'
+    },
+    identifier: 'analyzeTitles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-07-23T09:58:16.666Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:16.757Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:16.752Z',
+      uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+      kind: 'TEST_LOG',
+      message: '"Repeated words (more than twice):"',
+      level: 'INFO',
+      test_run_uuid: '68342ca9-d04d-4623-9827-db00800a30c9'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:18.530Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '8360d594-6beb-4c9e-b61b-3bc66370cd14',
+      name: 'scrapeAndTranslateArticles',
+      body: [Object],
+      identifier: 'scrapeAndTranslateArticles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'failed',
+      duration_in_ms: 20270,
+      started_at: '2025-07-23T09:57:53.143Z',
+      finished_at: '2025-07-23T09:58:13.413Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: 'org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="https://elpais.com/opinion/" class="" data-mrf-link="https://elpais.com/opinion/" cmp-ltrk="portada_menu" cmp-ltrk-idx="1" mrfobservableid="fcf725cc-65f1-4d08-afd6-2b34c096fc26">...</a> is not clickable at point (238, 293). Other element would receive the click: <button id="didomi-notice-learn-more-button" class="didomi-components-button didomi-button didomi-learn-more-button didomi-button-standard standard-button" aria-label="Learn More: Configure your consents" style="color: rgb(68, 68, 68); background-color: rgb(238, 238, 238); border-radius: 0px; border-color: rgba(34, 34, 34, 0.2); border-width: 1px; display: block !important;">...</button>\n' +
+        '  (Session info: chrome=120.0.6099.63)\n' +
+        "Build info: version: '4.20.0', revision: '866c76ca80'\n" +
+        "System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\n" +
+        'Driver info: org.openqa.selenium.remote.RemoteWebDriver\n' +
+        'Command: [6d484d5abd740167cf7ba084addc1c971c602c43, clickElement {id=DB2DD1A91CC12F0AA8D8A8427AD21CCC_element_11}]\n' +
+        'Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 120.0.6099.63, chrome: {chromedriverVersion: 120.0.6099.62 (93ab19d804d4..., userDataDir: C:\\Windows\\proxy\\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-aps.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 6d484d5abd740167cf7ba084add...}\n' +
+        "Element: [[RemoteWebDriver: chrome on windows (6d484d5abd740167cf7ba084addc1c971c602c43)] -> xpath: //a[contains(@href, '/opinion/')]]\n" +
+        'Session ID: 6d484d5abd740167cf7ba084addc1c971c602c43',
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [Array],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+      name: 'analyzeTitles',
+      body: [Object],
+      identifier: 'analyzeTitles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-07-23T09:58:16.666Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  { event_type: 'LogCreated', logs: [ [Object] ] }
+] to 2044:0
+2025-07-23T09:58:18.532Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:19.152Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+    integrations: { browserstack: [Object] }
+  }
+} to 2044:0
+2025-07-23T09:58:19.161Z CLI warn [observability:java:testng]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"Default test-1","test_result_at":"2025-07-23T15:28:14.935477900","test_scope":"Default suite.com.browserstack.ElPaisScraperTest","test_framework_name":"TestNG","test_tags":"","cbt_session_created":true,"test_started_at":"2025-07-23T15:28:14.840444","platform_index":1,"test_failure":null,"test_framework_version":"7.9.0","test_logs":[],"test_scopes":["Default suite","com.browserstack.ElPaisScraperTest"],"test_code":"public void com.browserstack.ElPaisScraperTest.analyzeTitles()","test_id":"Default test-1@1","test_uuid":"2085c5b8-3729-4d0c-9c77-85e6233bd87a","test_ended_at":"2025-07-23T15:28:14.935477900","automate_session_name":"Default test-11","test_session_name":"com.browserstack.ElPaisScraperTest-analyzeTitles","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"analyzeTitles","logs":[]}
+2025-07-23T09:58:19.162Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+    name: 'analyzeTitles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.analyzeTitles()'
+    },
+    identifier: 'analyzeTitles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 95,
+    started_at: '2025-07-23T09:58:14.840Z',
+    finished_at: '2025-07-23T09:58:14.935Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:19.181Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:58:19.178Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:20.103Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+    integrations: { browserstack: [Object] }
+  }
+} to 2044:0
+2025-07-23T09:58:20.110Z CLI warn [observability:java:testng]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"Default test-0","test_result_at":"2025-07-23T15:28:16.762193100","test_scope":"Default suite.com.browserstack.ElPaisScraperTest","test_framework_name":"TestNG","test_tags":"","cbt_session_created":true,"test_started_at":"2025-07-23T15:28:16.666658300","platform_index":0,"test_failure":null,"test_framework_version":"7.9.0","test_logs":[],"test_scopes":["Default suite","com.browserstack.ElPaisScraperTest"],"test_code":"public void com.browserstack.ElPaisScraperTest.analyzeTitles()","test_id":"Default test-0@0","test_uuid":"68342ca9-d04d-4623-9827-db00800a30c9","test_ended_at":"2025-07-23T15:28:16.763194700","automate_session_name":"Default test-00","test_session_name":"com.browserstack.ElPaisScraperTest-analyzeTitles","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"analyzeTitles","logs":[]}
+2025-07-23T09:58:20.112Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+    name: 'analyzeTitles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.analyzeTitles()'
+    },
+    identifier: 'analyzeTitles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 97,
+    started_at: '2025-07-23T09:58:16.666Z',
+    finished_at: '2025-07-23T09:58:16.763Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:20.132Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '68342ca9-d04d-4623-9827-db00800a30c9',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:58:20.128Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:20.544Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+      name: 'analyzeTitles',
+      body: [Object],
+      identifier: 'analyzeTitles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 95,
+      started_at: '2025-07-23T09:58:14.840Z',
+      finished_at: '2025-07-23T09:58:14.935Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:58:19.178Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '68342ca9-d04d-4623-9827-db00800a30c9',
+      name: 'analyzeTitles',
+      body: [Object],
+      identifier: 'analyzeTitles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 97,
+      started_at: '2025-07-23T09:58:16.666Z',
+      finished_at: '2025-07-23T09:58:16.763Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '68342ca9-d04d-4623-9827-db00800a30c9',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:58:20.128Z'
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:58:20.546Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:20.933Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+    name: 'tearDown',
+    result: 'passed',
+    test_run_id: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:58:19.178Z',
+    finished_at: '2025-07-23T09:58:20.925Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:21.430Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:21.426Z',
+      uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+      kind: 'TEST_LOG',
+      message: '"PASSED: com.browserstack.ElPaisScraperTest.analyzeTitles"',
+      level: 'INFO',
+      test_run_uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:21.443Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:21.438Z',
+      uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+      kind: 'TEST_LOG',
+      message: `"FAILED: com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles\\norg.openqa.selenium.WebDriverException: Build info: version: '4.20.0', revision: '866c76ca80'\\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\\nDriver info: org.openqa.selenium.remote.RemoteWebDriver\\nCommand: [3baa4e93bd62c62900dae331333b6f88f45e4ad6, clickElement {id=node-2FD41813-C2A3-46CB-9DC3-430C43E8E6D3}]\\nCapabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 15.6.1, optimalHubUrl: hub-aps.browserstack.com, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:platformBuildVersion: 21G83, safari:platformVersion: 12.5.1, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webdriver.remote.sessionid: 3baa4e93bd62c62900dae331333..., webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}}\\nElement: [[RemoteWebDriver: Safari on mac (3baa4e93bd62c62900dae331333b6f88f45e4ad6)] -> xpath: //a[contains(@href, '/opinion/')]]\\nSession ID: 3baa4e93bd62c62900dae331333b6f88f45e4ad6\\r\\n\\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\\r\\n\\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\\r\\n\\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\\r\\n\\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\\r\\n\\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\\r\\n\\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\\r\\n\\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\\r\\n\\tat com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles(ElPaisScraperTest.java:56)\\r\\n\\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\\r\\n\\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\\r\\n\\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)\\r\\n\\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\\r\\n\\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)\\r\\n\\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)\\r\\n\\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\\r\\n\\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\\r\\n\\tat org.testng.TestRunner.privateRun(TestRunner.java:819)\\r\\n\\tat org.testng.TestRunner.run(TestRunner.java:619)\\r\\n\\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:443)\\r\\n\\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)\\r\\n\\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)\\r\\n\\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\\r\\n\\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\\r\\n\\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\\r\\n\\tat java.base/java.lang.Thread.run(Thread.java:1583)\\r\\n"`,
+      level: 'INFO',
+      test_run_uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:21.456Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:21.451Z',
+      uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+      kind: 'TEST_LOG',
+      message: '"\\n===============================================\\n    Default test-1\\n    Tests run: 2, Failures: 1, Skips: 0\\n===============================================\\n"',
+      level: 'INFO',
+      test_run_uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:21.727Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+    name: 'tearDown',
+    result: 'passed',
+    test_run_id: '68342ca9-d04d-4623-9827-db00800a30c9',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:58:20.128Z',
+    finished_at: '2025-07-23T09:58:21.720Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:22.554Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'd4fa4704-5b16-4ee0-9bad-b9b32755a6ea',
+      name: 'tearDown',
+      result: 'passed',
+      test_run_id: '2085c5b8-3729-4d0c-9c77-85e6233bd87a',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:58:19.178Z',
+      finished_at: '2025-07-23T09:58:20.925Z'
+    },
+    logs: []
+  },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+      name: 'tearDown',
+      result: 'passed',
+      test_run_id: '68342ca9-d04d-4623-9827-db00800a30c9',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:58:20.128Z',
+      finished_at: '2025-07-23T09:58:21.720Z'
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:58:22.555Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:23.336Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:23.331Z',
+      uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+      kind: 'TEST_LOG',
+      message: '"PASSED: com.browserstack.ElPaisScraperTest.analyzeTitles"',
+      level: 'INFO',
+      test_run_uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:23.349Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:23.341Z',
+      uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+      kind: 'TEST_LOG',
+      message: `"FAILED: com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles\\norg.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href=\\"https://elpais.com/opinion/\\" class=\\"\\" data-mrf-link=\\"https://elpais.com/opinion/\\" cmp-ltrk=\\"portada_menu\\" cmp-ltrk-idx=\\"1\\" mrfobservableid=\\"fcf725cc-65f1-4d08-afd6-2b34c096fc26\\">...</a> is not clickable at point (238, 293). Other element would receive the click: <button id=\\"didomi-notice-learn-more-button\\" class=\\"didomi-components-button didomi-button didomi-learn-more-button didomi-button-standard standard-button\\" aria-label=\\"Learn More: Configure your consents\\" style=\\"color: rgb(68, 68, 68); background-color: rgb(238, 238, 238); border-radius: 0px; border-color: rgba(34, 34, 34, 0.2); border-width: 1px; display: block !important;\\">...</button>\\n  (Session info: chrome=120.0.6099.63)\\nBuild info: version: '4.20.0', revision: '866c76ca80'\\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\\nDriver info: org.openqa.selenium.remote.RemoteWebDriver\\nCommand: [6d484d5abd740167cf7ba084addc1c971c602c43, clickElement {id=DB2DD1A91CC12F0AA8D8A8427AD21CCC_element_11}]\\nCapabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 120.0.6099.63, chrome: {chromedriverVersion: 120.0.6099.62 (93ab19d804d4..., userDataDir: C:\\\\Windows\\\\proxy\\\\scoped_dir...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:9222}, networkConnectionEnabled: false, optimalHubUrl: hub-aps.browserstack.com, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true, webdriver.remote.sessionid: 6d484d5abd740167cf7ba084add...}\\nElement: [[RemoteWebDriver: chrome on windows (6d484d5abd740167cf7ba084addc1c971c602c43)] -> xpath: //a[contains(@href, '/opinion/')]]\\nSession ID: 6d484d5abd740167cf7ba084addc1c971c602c43\\r\\n\\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\\r\\n\\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\\r\\n\\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\\r\\n\\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\\r\\n\\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\\r\\n\\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\\r\\n\\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\\r\\n\\tat com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles(ElPaisScraperTest.java:56)\\r\\n\\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\\r\\n\\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\\r\\n\\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)\\r\\n\\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\\r\\n\\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)\\r\\n\\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)\\r\\n\\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\\r\\n\\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\\r\\n\\tat org.testng.TestRunner.privateRun(TestRunner.java:819)\\r\\n\\tat org.testng.TestRunner.run(TestRunner.java:619)\\r\\n\\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:443)\\r\\n\\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)\\r\\n\\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)\\r\\n\\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\\r\\n\\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\\r\\n\\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\\r\\n\\tat java.base/java.lang.Thread.run(Thread.java:1583)\\r\\n"`,
+      level: 'INFO',
+      test_run_uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:23.359Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:23.354Z',
+      uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567',
+      kind: 'TEST_LOG',
+      message: '"\\n===============================================\\n    Default test-0\\n    Tests run: 2, Failures: 1, Skips: 0\\n===============================================\\n"',
+      level: 'INFO',
+      test_run_uuid: 'cb34501e-1139-4cb3-934c-c88bd7540567'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:24.566Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] }
+] to 2044:0
+2025-07-23T09:58:24.568Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:32.640Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+    integrations: { browserstack: [Object] }
+  }
+} to 2044:0
+2025-07-23T09:58:32.652Z CLI warn [observability:java:testng]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  TestRunFinished: event={"test_hook_last_started":"BEFORE_CLASS","test_failure_type":"UnhandledError","test_rerun_name":"Default test-2","test_result_at":"2025-07-23T15:28:30.080892","test_scope":"Default suite.com.browserstack.ElPaisScraperTest","test_framework_name":"TestNG","test_tags":"","cbt_session_created":true,"test_started_at":"2025-07-23T15:28:12.494806800","platform_index":0,"test_failure":[{"backtrace":["org.openqa.selenium.WebDriverException: Element is not currently visible and may not be manipulated","Build info: version: '4.20.0', revision: '866c76ca80'","System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'","Driver info: org.openqa.selenium.remote.RemoteWebDriver","Command: [c84d44ee5d0206297118a7c926d1e13e50267951, clickElement {id=5000}]","Capabilities {automationName: XCUITest, bootstrapPath: /usr/local/.browserstack/co..., browserName: , browserstack.isTargetBased: true, bundleId: browserstack.chromium.p.109..., databaseEnabled: false, deviceName: iPhone 13, deviceOrientation: PORTRAIT, javascriptEnabled: true, keychainPassword: [REDACTED VALUE], keychainPath: [REDACTED VALUE], locationContextEnabled: false, networkConnectionEnabled: false, newCommandTimeout: 0, noReset: true, optimalHubUrl: hub-euw.browserstack.com, orientation: PORTRAIT, platform: MAC, platformName: IOS, realMobile: true, takesScreenshot: true, udid: 00008110-001425611E44801E, useXctestrunFile: true, webStorageEnabled: false}","Element: [[RemoteWebDriver:  on IOS (c84d44ee5d0206297118a7c926d1e13e50267951)] -> xpath: //a[contains(@href, '/opinion/')]]","Session ID: c84d44ee5d0206297118a7c926d1e13e50267951\r","\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r","\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r","\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r","\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r","\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r","\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r","\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\r","\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\r","\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\r","\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\r","\tat com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles(ElPaisScraperTest.java:56)\r","\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:819)\r","\tat org.testng.TestRunner.run(TestRunner.java:619)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:443)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\r","\tat java.base/java.lang.Thread.run(Thread.java:1583)\r"]}],"test_framework_version":"7.9.0","test_logs":[],"test_scopes":["Default suite","com.browserstack.ElPaisScraperTest"],"test_code":"public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception","test_id":"Default test-2@2","test_uuid":"0a485390-9a9c-432e-a890-996a44f6d896","test_ended_at":"2025-07-23T15:28:30.081892","automate_session_name":"Default test-22","test_hook_last_finished":"BEFORE_CLASS","test_session_name":"com.browserstack.ElPaisScraperTest-scrapeAndTranslateArticles","test_hook_state":"sdk:hook:cff876df","custom_metadata":{},"test_failure_reason":"org.openqa.selenium.WebDriverException: Element is not currently visible and may not be manipulated\nBuild info: version: '4.20.0', revision: '866c76ca80'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\nDriver info: org.openqa.selenium.remote.RemoteWebDriver\nCommand: [c84d44ee5d0206297118a7c926d1e13e50267951, clickElement {id=5000}]\nCapabilities {automationName: XCUITest, bootstrapPath: /usr/local/.browserstack/co..., browserName: , browserstack.isTargetBased: true, bundleId: browserstack.chromium.p.109..., databaseEnabled: false, deviceName: iPhone 13, deviceOrientation: PORTRAIT, javascriptEnabled: true, keychainPassword: [REDACTED VALUE], keychainPath: [REDACTED VALUE], locationContextEnabled: false, networkConnectionEnabled: false, newCommandTimeout: 0, noReset: true, optimalHubUrl: hub-euw.browserstack.com, orientation: PORTRAIT, platform: MAC, platformName: IOS, realMobile: true, takesScreenshot: true, udid: 00008110-001425611E44801E, useXctestrunFile: true, webStorageEnabled: false}\nElement: [[RemoteWebDriver:  on IOS (c84d44ee5d0206297118a7c926d1e13e50267951)] -> xpath: //a[contains(@href, '/opinion/')]]\nSession ID: c84d44ee5d0206297118a7c926d1e13e50267951","test_location":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_hooks_started":{"BEFORE_CLASS":[]},"test_file_path":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_result":"failed","test_hooks_finished":{"BEFORE_CLASS":[{"hook_name":"setUp","hook_result":"passed","test_file_path":"testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","event_started_at":"2025-07-23T15:27:44.529205300","hook_id":"64c36b78-9627-4376-9ecb-194a0a636c8f","hook_logs":[],"logs":[],"key":"BEFORE_CLASS","custom_metadata":{},"event_ended_at":"2025-07-23T15:28:12.462091100","test_location":"testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java"}]},"hook_id":"64c36b78-9627-4376-9ecb-194a0a636c8f","test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"scrapeAndTranslateArticles","logs":[]}
+2025-07-23T09:58:32.655Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+    name: 'scrapeAndTranslateArticles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles() throws java.lang.Exception'
+    },
+    identifier: 'scrapeAndTranslateArticles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'failed',
+    duration_in_ms: 17587,
+    started_at: '2025-07-23T09:58:12.494Z',
+    finished_at: '2025-07-23T09:58:30.081Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'org.openqa.selenium.WebDriverException: Element is not currently visible and may not be manipulated\n' +
+      "Build info: version: '4.20.0', revision: '866c76ca80'\n" +
+      "System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\n" +
+      'Driver info: org.openqa.selenium.remote.RemoteWebDriver\n' +
+      'Command: [c84d44ee5d0206297118a7c926d1e13e50267951, clickElement {id=5000}]\n' +
+      'Capabilities {automationName: XCUITest, bootstrapPath: /usr/local/.browserstack/co..., browserName: , browserstack.isTargetBased: true, bundleId: browserstack.chromium.p.109..., databaseEnabled: false, deviceName: iPhone 13, deviceOrientation: PORTRAIT, javascriptEnabled: true, keychainPassword: [REDACTED VALUE], keychainPath: [REDACTED VALUE], locationContextEnabled: false, networkConnectionEnabled: false, newCommandTimeout: 0, noReset: true, optimalHubUrl: hub-euw.browserstack.com, orientation: PORTRAIT, platform: MAC, platformName: IOS, realMobile: true, takesScreenshot: true, udid: 00008110-001425611E44801E, useXctestrunFile: true, webStorageEnabled: false}\n' +
+      "Element: [[RemoteWebDriver:  on IOS (c84d44ee5d0206297118a7c926d1e13e50267951)] -> xpath: //a[contains(@href, '/opinion/')]]\n" +
+      'Session ID: c84d44ee5d0206297118a7c926d1e13e50267951',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-2' },
+    hooks: [ '64c36b78-9627-4376-9ecb-194a0a636c8f' ],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:32.688Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+    name: 'analyzeTitles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.analyzeTitles()'
+    },
+    identifier: 'analyzeTitles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-07-23T09:58:32.682Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:32.770Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:32.765Z',
+      uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+      kind: 'TEST_LOG',
+      message: '"Repeated words (more than twice):"',
+      level: 'INFO',
+      test_run_uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:34.590Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '0a485390-9a9c-432e-a890-996a44f6d896',
+      name: 'scrapeAndTranslateArticles',
+      body: [Object],
+      identifier: 'scrapeAndTranslateArticles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'failed',
+      duration_in_ms: 17587,
+      started_at: '2025-07-23T09:58:12.494Z',
+      finished_at: '2025-07-23T09:58:30.081Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: 'org.openqa.selenium.WebDriverException: Element is not currently visible and may not be manipulated\n' +
+        "Build info: version: '4.20.0', revision: '866c76ca80'\n" +
+        "System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\n" +
+        'Driver info: org.openqa.selenium.remote.RemoteWebDriver\n' +
+        'Command: [c84d44ee5d0206297118a7c926d1e13e50267951, clickElement {id=5000}]\n' +
+        'Capabilities {automationName: XCUITest, bootstrapPath: /usr/local/.browserstack/co..., browserName: , browserstack.isTargetBased: true, bundleId: browserstack.chromium.p.109..., databaseEnabled: false, deviceName: iPhone 13, deviceOrientation: PORTRAIT, javascriptEnabled: true, keychainPassword: [REDACTED VALUE], keychainPath: [REDACTED VALUE], locationContextEnabled: false, networkConnectionEnabled: false, newCommandTimeout: 0, noReset: true, optimalHubUrl: hub-euw.browserstack.com, orientation: PORTRAIT, platform: MAC, platformName: IOS, realMobile: true, takesScreenshot: true, udid: 00008110-001425611E44801E, useXctestrunFile: true, webStorageEnabled: false}\n' +
+        "Element: [[RemoteWebDriver:  on IOS (c84d44ee5d0206297118a7c926d1e13e50267951)] -> xpath: //a[contains(@href, '/opinion/')]]\n" +
+        'Session ID: c84d44ee5d0206297118a7c926d1e13e50267951',
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [Array],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+      name: 'analyzeTitles',
+      body: [Object],
+      identifier: 'analyzeTitles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-07-23T09:58:32.682Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  { event_type: 'LogCreated', logs: [ [Object] ] }
+] to 2044:0
+2025-07-23T09:58:34.592Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:36.813Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+    integrations: { browserstack: [Object] }
+  }
+} to 2044:0
+2025-07-23T09:58:36.821Z CLI warn [observability:java:testng]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  TestRunFinished: event={"test_failure_type":null,"test_rerun_name":"Default test-2","test_result_at":"2025-07-23T15:28:32.775142","test_scope":"Default suite.com.browserstack.ElPaisScraperTest","test_framework_name":"TestNG","test_tags":"","cbt_session_created":true,"test_started_at":"2025-07-23T15:28:32.682475400","platform_index":2,"test_failure":null,"test_framework_version":"7.9.0","test_logs":[],"test_scopes":["Default suite","com.browserstack.ElPaisScraperTest"],"test_code":"public void com.browserstack.ElPaisScraperTest.analyzeTitles()","test_id":"Default test-2@2","test_uuid":"3a4b97cf-4ce0-42d1-b6e2-0b11787f505d","test_ended_at":"2025-07-23T15:28:32.775142","automate_session_name":"Default test-22","test_session_name":"com.browserstack.ElPaisScraperTest-analyzeTitles","custom_metadata":{},"test_failure_reason":null,"test_location":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_hooks_started":{},"test_file_path":"src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java","test_result":"passed","test_hooks_finished":{},"test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"analyzeTitles","logs":[]}
+2025-07-23T09:58:36.822Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+    name: 'analyzeTitles',
+    body: {
+      lang: 'java',
+      code: 'public void com.browserstack.ElPaisScraperTest.analyzeTitles()'
+    },
+    identifier: 'analyzeTitles',
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    meta: {},
+    result: 'passed',
+    duration_in_ms: 93,
+    started_at: '2025-07-23T09:58:32.682Z',
+    finished_at: '2025-07-23T09:58:32.775Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [],
+    customRerunParam: { rerun_name: 'Default test-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:36.857Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:58:36.851Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:38.604Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+      name: 'analyzeTitles',
+      body: [Object],
+      identifier: 'analyzeTitles',
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      scopes: [Array],
+      file_name: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      meta: {},
+      result: 'passed',
+      duration_in_ms: 93,
+      started_at: '2025-07-23T09:58:32.682Z',
+      finished_at: '2025-07-23T09:58:32.775Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:58:36.851Z'
+    },
+    logs: []
+  }
+] to 2044:0
+2025-07-23T09:58:38.606Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:38.664Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+    name: 'tearDown',
+    result: 'passed',
+    test_run_id: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+    body: { lang: 'java', code: null },
+    scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+    custom_metadata: {},
+    tags: [],
+    scopes: [ 'Default suite', 'com.browserstack.ElPaisScraperTest' ],
+    file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    vc_filepath: '',
+    location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+    started_at: '2025-07-23T09:58:36.851Z',
+    finished_at: '2025-07-23T09:58:38.657Z'
+  },
+  logs: []
+} to 2044:0
+2025-07-23T09:58:39.163Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:39.158Z',
+      uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+      kind: 'TEST_LOG',
+      message: '"PASSED: com.browserstack.ElPaisScraperTest.analyzeTitles"',
+      level: 'INFO',
+      test_run_uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:39.172Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:39.167Z',
+      uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+      kind: 'TEST_LOG',
+      message: `"FAILED: com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles\\norg.openqa.selenium.WebDriverException: Element is not currently visible and may not be manipulated\\nBuild info: version: '4.20.0', revision: '866c76ca80'\\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'\\nDriver info: org.openqa.selenium.remote.RemoteWebDriver\\nCommand: [c84d44ee5d0206297118a7c926d1e13e50267951, clickElement {id=5000}]\\nCapabilities {automationName: XCUITest, bootstrapPath: /usr/local/.browserstack/co..., browserName: , browserstack.isTargetBased: true, bundleId: browserstack.chromium.p.109..., databaseEnabled: false, deviceName: iPhone 13, deviceOrientation: PORTRAIT, javascriptEnabled: true, keychainPassword: [REDACTED VALUE], keychainPath: [REDACTED VALUE], locationContextEnabled: false, networkConnectionEnabled: false, newCommandTimeout: 0, noReset: true, optimalHubUrl: hub-euw.browserstack.com, orientation: PORTRAIT, platform: MAC, platformName: IOS, realMobile: true, takesScreenshot: true, udid: 00008110-001425611E44801E, useXctestrunFile: true, webStorageEnabled: false}\\nElement: [[RemoteWebDriver:  on IOS (c84d44ee5d0206297118a7c926d1e13e50267951)] -> xpath: //a[contains(@href, '/opinion/')]]\\nSession ID: c84d44ee5d0206297118a7c926d1e13e50267951\\r\\n\\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\\r\\n\\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\\r\\n\\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\\r\\n\\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\\r\\n\\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\\r\\n\\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\\r\\n\\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)\\r\\n\\tat org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)\\r\\n\\tat com.browserstack.ElPaisScraperTest.scrapeAndTranslateArticles(ElPaisScraperTest.java:56)\\r\\n\\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\\r\\n\\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\\r\\n\\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)\\r\\n\\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\\r\\n\\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)\\r\\n\\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)\\r\\n\\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)\\r\\n\\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\\r\\n\\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\\r\\n\\tat org.testng.TestRunner.privateRun(TestRunner.java:819)\\r\\n\\tat org.testng.TestRunner.run(TestRunner.java:619)\\r\\n\\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:443)\\r\\n\\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)\\r\\n\\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)\\r\\n\\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\\r\\n\\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\\r\\n\\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\\r\\n\\tat java.base/java.lang.Thread.run(Thread.java:1583)\\r\\n"`,
+      level: 'INFO',
+      test_run_uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:39.182Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'TestNG',
+      testFrameworkVersion: '7.9.0',
+      testFrameworkState: 'LOG',
+      timestamp: '2025-07-23T09:58:39.178Z',
+      uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+      kind: 'TEST_LOG',
+      message: '"\\n===============================================\\n    Default test-2\\n    Tests run: 2, Failures: 1, Skips: 0\\n===============================================\\n"',
+      level: 'INFO',
+      test_run_uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e'
+    }
+  ]
+} to 2044:0
+2025-07-23T09:58:40.611Z CLI info [testhub:request-queue-handler]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '1ecc4c43-ed71-4fb8-9978-5c965c8bf98e',
+      name: 'tearDown',
+      result: 'passed',
+      test_run_id: '3a4b97cf-4ce0-42d1-b6e2-0b11787f505d',
+      body: [Object],
+      scope: 'Default suite.com.browserstack.ElPaisScraperTest',
+      custom_metadata: {},
+      tags: [],
+      scopes: [Array],
+      file_name: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      vc_filepath: '',
+      location: 'testng-browserstack-master\\src\\test\\java\\com\\browserstack\\ElPaisScraperTest.java',
+      started_at: '2025-07-23T09:58:36.851Z',
+      finished_at: '2025-07-23T09:58:38.657Z'
+    },
+    logs: []
+  },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] },
+  { event_type: 'LogCreated', logs: [ [Object] ] }
+] to 2044:0
+2025-07-23T09:58:40.611Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-07-23T09:58:41.511Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-07-23T09:58:42.295Z CLI info [testhub:module]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  stopBuild: qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l request={"finished_at":"2025-07-23T09:58:39.336Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2025-07-23T09:58:42.297Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-07-23T09:58:42.299Z CLI info [observability:module]  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  Visit https://observability.browserstack.com/builds/qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l to view build report, insights, and many more debugging information all at one place!
+2025-07-23T09:58:45.013Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-07-23T09:58:45.730Z CLI info  [pmniteshkumar_p1ayKZ]  [qlaccah8devisgubsoohq47xt8ptdng8gvgkgr1l]  [dae5652e-8c8a-4ffc-97eb-4872426ef348]  [PRODUCTION] Making POST request to https://eds.browserstack.com

@@ -1,0 +1,15 @@
+[ {
+  "duration" : 0.008799999952316284,
+  "eventName" : "sdk:pre-test",
+  "startTime" : 1.69970496737E7,
+  "success" : true,
+  "worker" : 1,
+  "failure" : null,
+  "details" : null,
+  "entryType" : "measure",
+  "platform" : 0,
+  "command" : null,
+  "testName" : null,
+  "hookType" : "",
+  "cli" : false
+} ]
